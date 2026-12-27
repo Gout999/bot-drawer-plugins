@@ -1,0 +1,4 @@
+interface:
+  display_name: "Glossary Spot Check"
+  short_description: "Review terms in paired text"
+  default_prompt: "Glossary English to Spanish: Save draft \u2192 Guardar borrador. Pair A reads Save draft / Guardar borrador. Pair B reads Save draft / Guardar copia. Pair C reads Open / Abrir."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Interview Intro Clock"
+  short_description: "Time a spoken introduction"
+  default_prompt: "I have 45 seconds including 5 seconds of pauses at 120 words a minute. My only example is cleaning a student event roster in a spreadsheet. I want to work on reliable operations."

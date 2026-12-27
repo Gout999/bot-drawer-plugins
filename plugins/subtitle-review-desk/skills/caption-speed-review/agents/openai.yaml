@@ -1,0 +1,4 @@
+interface:
+  display_name: "Caption Speed Review"
+  short_description: "Find fast and clashing cues"
+  default_prompt: "Our brief allows 17 characters per second including spaces. Cue 1 runs from 00:00:02,000 to 00:00:04,000 and has 40 visible characters. Cue 2 starts at 00:00:03,900."

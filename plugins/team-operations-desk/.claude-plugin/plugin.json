@@ -1,0 +1,11 @@
+{
+  "name": "team-operations-desk",
+  "version": "1.0.0",
+  "description": "Keep meeting commitments separate from suggestions, trace project dependencies, document a repeatable process and turn source updates into a weekly status report with evidence.",
+  "author": {
+    "name": "GOUT99",
+    "url": "https://github.com/Gout999/bot-drawer"
+  },
+  "homepage": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/team-operations-desk",
+  "repository": "https://github.com/Gout999/bot-drawer-plugins"
+}

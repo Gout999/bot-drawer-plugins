@@ -1,0 +1,4 @@
+interface:
+  display_name: "Open Order Pick List"
+  short_description: "Group only outstanding units"
+  default_prompt: "Order A line 01 for SKU 007 at shelf X needs 2 units, with 1 already fulfilled. Order B line 01 for the same SKU and shelf needs 3, none fulfilled. A held order C asks for 4 more."

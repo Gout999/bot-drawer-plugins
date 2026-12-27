@@ -1,0 +1,11 @@
+{
+  "name": "rental-turnover-desk",
+  "version": "1.0.0",
+  "description": "Test a cleaner’s route against arrival deadlines, count linen still in the wash, reconcile room checks and make a restock list for several properties. Use anonymous unit codes.",
+  "author": {
+    "name": "GOUT99",
+    "url": "https://github.com/Gout999/bot-drawer"
+  },
+  "homepage": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/rental-turnover-desk",
+  "repository": "https://github.com/Gout999/bot-drawer-plugins"
+}

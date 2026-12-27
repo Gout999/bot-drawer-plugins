@@ -1,0 +1,4 @@
+interface:
+  display_name: "SKU Image Matcher"
+  short_description: "Pair photos with item codes"
+  default_prompt: "SKUs are 007, 7, XL and XL_1. Files are 007.jpg, 7_2.png, XL_1.jpg and cover.pdf. An optional _number denotes the photo slot."

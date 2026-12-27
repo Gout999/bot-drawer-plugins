@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shift Gap Finder"
+  short_description: "Find unstaffed event slots"
+  default_prompt: "Same room, no buffer. Welcome 09:00\u201310:00 needs 2, desk 10:00\u201311:00 needs 1. A available 9\u201311 both roles, B 9\u201310 welcome only. Max two hours each."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Feedback Decision Log"
+  short_description: "Resolve opposing design notes"
+  default_prompt: "v3. A wants a blue headline, B wants a red headline, C wants a typo fixed, D also reports that typo. R approves the final version but has not chosen yet."

@@ -1,0 +1,30 @@
+{
+  "name": "speaker-cue-desk",
+  "version": "1.0.0",
+  "description": "Fit a presentation to a hard stop, chair a panel, turn timestamped transcripts into chapter notes and check how inserted or removed audio affects chapter markers.",
+  "author": {
+    "name": "GOUT99",
+    "url": "https://github.com/Gout999/bot-drawer"
+  },
+  "homepage": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/speaker-cue-desk",
+  "repository": "https://github.com/Gout999/bot-drawer-plugins",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Speaker Cue Desk",
+    "shortDescription": "Time talks and podcast edits",
+    "longDescription": "Fit a presentation to a hard stop, chair a panel, turn timestamped transcripts into chapter notes and check how inserted or removed audio affects chapter markers.\n\nTalk Time Trimmer\nTurn your rehearsal time, slides and fixed pauses into a speaking budget. Get a timed outline, the shortest cuts that preserve your main point and a fallback ending if the room runs late.\n\nTranscript Chapters\nTurn a timecoded podcast transcript into a clean chapter list and short episode notes. Each start traces to a supplied cue. Untimed text gets an outline with clearly marked gaps.\n\nPodcast Ad Clock\nMap clean-master chapter times to an ad-supported episode. Separate fixed breaks from dynamic ad slots, calculate earliest and latest starts when possible, and show where player timestamps stop being reliable.\n\nPanel Chair Notes\nBuild a panel moderator’s cue card. Protect audience questions, rotate who speaks first, prepare natural interruptions and get a recovery plan when one answer runs over.\n\nUse redacted text. These workflows have no connected accounts or live actions. Review names, quantities, estimates and times before use.",
+    "category": "Creativity",
+    "defaultPrompt": [
+      "My five-minute talk includes a 30-second video. I speak 120 words per minute. Can I fit 610 words?",
+      "Make a panel plan for 45 minutes, three speakers and 10 minutes of audience questions.",
+      "Realign chapter starts at 00:00, 05:00 and 10:00 after a fixed 30-second insert at 02:00."
+    ],
+    "logo": "./assets/icon.png",
+    "composerIcon": "./assets/icon.png",
+    "developerName": "GOUT99",
+    "websiteURL": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/speaker-cue-desk",
+    "privacyPolicyURL": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/privacy",
+    "termsOfServiceURL": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/terms",
+    "brandColor": "#304FE8"
+  }
+}

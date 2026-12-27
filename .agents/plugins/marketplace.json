@@ -1,0 +1,140 @@
+{
+  "name": "bot-drawer",
+  "interface": {
+    "displayName": "Bot Drawer"
+  },
+  "plugins": [
+    {
+      "name": "catalog-import-desk",
+      "source": {
+        "source": "local",
+        "path": "./plugins/catalog-import-desk"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Business & Operations"
+    },
+    {
+      "name": "client-revision-desk",
+      "source": {
+        "source": "local",
+        "path": "./plugins/client-revision-desk"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Creativity"
+    },
+    {
+      "name": "exam-practice-desk",
+      "source": {
+        "source": "local",
+        "path": "./plugins/exam-practice-desk"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Education & Research"
+    },
+    {
+      "name": "guest-list-desk",
+      "source": {
+        "source": "local",
+        "path": "./plugins/guest-list-desk"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "interview-practice-desk",
+      "source": {
+        "source": "local",
+        "path": "./plugins/interview-practice-desk"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "maker-order-desk",
+      "source": {
+        "source": "local",
+        "path": "./plugins/maker-order-desk"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Business & Operations"
+    },
+    {
+      "name": "order-dispatch-desk",
+      "source": {
+        "source": "local",
+        "path": "./plugins/order-dispatch-desk"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Business & Operations"
+    },
+    {
+      "name": "rental-turnover-desk",
+      "source": {
+        "source": "local",
+        "path": "./plugins/rental-turnover-desk"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Business & Operations"
+    },
+    {
+      "name": "speaker-cue-desk",
+      "source": {
+        "source": "local",
+        "path": "./plugins/speaker-cue-desk"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Creativity"
+    },
+    {
+      "name": "subtitle-review-desk",
+      "source": {
+        "source": "local",
+        "path": "./plugins/subtitle-review-desk"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Creativity"
+    },
+    {
+      "name": "team-operations-desk",
+      "source": {
+        "source": "local",
+        "path": "./plugins/team-operations-desk"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

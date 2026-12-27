@@ -1,0 +1,4 @@
+interface:
+  display_name: "Wedding Photo Order"
+  short_description: "Plan the family photo lineup"
+  default_prompt: "4:00\u20134:10. Two minutes each. Couple + Gran, couple + Gran + Jo, couple + Lee. Gran leaves by 4:05. Keep Jo and Lee apart."

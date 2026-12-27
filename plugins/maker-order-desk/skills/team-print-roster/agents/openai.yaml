@@ -1,0 +1,4 @@
+interface:
+  display_name: "Team Print Roster"
+  short_description: "Sort jerseys by job and bag"
+  default_prompt: "Adult navy tee, front logo each. Bag A, M, 2 blank backs. Bag B, S, 1 with back 07. Bag C, size missing, 1 blank back. Make press and bag lists."

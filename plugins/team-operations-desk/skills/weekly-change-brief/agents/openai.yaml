@@ -1,0 +1,4 @@
+interface:
+  display_name: "Weekly Change Brief"
+  short_description: "Show what changed this week"
+  default_prompt: "Old weekly report. A open, forecast 2027-01-08. B done. C open. New report. A blocked, forecast 2027-01-11. B reopened. D added. Draft a weekly update."

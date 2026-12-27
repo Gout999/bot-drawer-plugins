@@ -1,0 +1,4 @@
+interface:
+  display_name: "Variant Collision Check"
+  short_description: "Catch duplicate options"
+  default_prompt: "All rows are variants of Tee. Columns are SKU, color, size. 007, Blue, S. 008, Blue, S. 009, Blue, M. 7, blue, M."

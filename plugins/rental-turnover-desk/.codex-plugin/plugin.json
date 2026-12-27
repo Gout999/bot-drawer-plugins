@@ -1,0 +1,30 @@
+{
+  "name": "rental-turnover-desk",
+  "version": "1.0.0",
+  "description": "Test a cleaner’s route against arrival deadlines, count linen still in the wash, reconcile room checks and make a restock list for several properties. Use anonymous unit codes.",
+  "author": {
+    "name": "GOUT99",
+    "url": "https://github.com/Gout999/bot-drawer"
+  },
+  "homepage": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/rental-turnover-desk",
+  "repository": "https://github.com/Gout999/bot-drawer-plugins",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Rental Turnover Desk",
+    "shortDescription": "Plan a short-stay changeover",
+    "longDescription": "Test a cleaner’s route against arrival deadlines, count linen still in the wash, reconcile room checks and make a restock list for several properties. Use anonymous unit codes.\n\nTurnover Route Check\nCheck one cleaner’s sequence of short-stay changeovers for access gaps, travel, preparation time and missed arrival deadlines. See the first bottleneck and which changes would actually help.\n\nLinen Return Clock\nFind the first linen shortfall by item and time. Separate usable stock from loads still in transit, then calculate how much extra stock covers the tightest moment.\n\nRoom Check Handoff\nCompare a turnover checklist with the records that came back. Find missing evidence, reused references and conflicting reports without publishing guest details or property photos.\n\nRestock by Property\nCalculate a restock list from usable counts, expected uses, confirmed deliveries and reserve targets. Round to whole packs and show where separate orders create leftovers.\n\nUse redacted text. These workflows have no connected accounts or live actions. Review names, quantities, estimates and times before use.",
+    "category": "Business & Operations",
+    "defaultPrompt": [
+      "Finish Unit A by 13:00 after a 90-minute clean starting at 11:00. Unit B needs 75 minutes by 14:00, 20 minutes away.",
+      "Two rooms each need two fresh towels by 14:00. We have three now. Two return from laundry at 14:30.",
+      "Room A has separate desk and floor checks. Only the desk check was recorded. What is outstanding?"
+    ],
+    "logo": "./assets/icon.png",
+    "composerIcon": "./assets/icon.png",
+    "developerName": "GOUT99",
+    "websiteURL": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/rental-turnover-desk",
+    "privacyPolicyURL": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/privacy",
+    "termsOfServiceURL": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/terms",
+    "brandColor": "#304FE8"
+  }
+}

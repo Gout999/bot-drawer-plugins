@@ -1,0 +1,4 @@
+interface:
+  display_name: "Application Evidence Log"
+  short_description: "Check duplicate applications"
+  default_prompt: "Acorn job 007. Board A says saved. My notes say I pressed submit but the portal timed out. Acorn job 7 has a received email. A second board mentions job 007."

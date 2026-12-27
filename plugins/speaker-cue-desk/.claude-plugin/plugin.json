@@ -1,0 +1,11 @@
+{
+  "name": "speaker-cue-desk",
+  "version": "1.0.0",
+  "description": "Fit a presentation to a hard stop, chair a panel, turn timestamped transcripts into chapter notes and check how inserted or removed audio affects chapter markers.",
+  "author": {
+    "name": "GOUT99",
+    "url": "https://github.com/Gout999/bot-drawer"
+  },
+  "homepage": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/speaker-cue-desk",
+  "repository": "https://github.com/Gout999/bot-drawer-plugins"
+}

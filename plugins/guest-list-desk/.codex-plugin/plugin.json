@@ -1,0 +1,30 @@
+{
+  "name": "guest-list-desk",
+  "version": "1.0.0",
+  "description": "Plan group portraits, check table assignments, count meal choices and fill volunteer shifts. Keep attendance constraints visible and private notes out of public call sheets.",
+  "author": {
+    "name": "GOUT99",
+    "url": "https://github.com/Gout999/bot-drawer"
+  },
+  "homepage": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/guest-list-desk",
+  "repository": "https://github.com/Gout999/bot-drawer-plugins",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Guest List Desk",
+    "shortDescription": "Plan people, rooms and shifts",
+    "longDescription": "Plan group portraits, check table assignments, count meal choices and fill volunteer shifts. Keep attendance constraints visible and private notes out of public call sheets.\n\nWedding Photo Order\nTurn a wedding group photo list into a timed call sheet. See who stays, who joins and who can leave after each shot. Check early departures, separate groups, missing names and an overfull time slot. Give your helper a short read-aloud list without private family notes.\n\nTable Seat Fix\nFit families, teams or small parties into tables with different capacities. Keep must-sit and keep-apart rules visible in the planning copy. After a cancellation, get a revised seat plan with a short list of moves.\n\nRSVP Meal Check\nReconcile RSVPs, unnamed guests, missing choices and vendor meals. Get an attendance range, a caterer summary and a short follow-up list. Keep dietary notes separate from meal counts.\n\nShift Gap Finder\nCompare volunteer availability with a shift list. Find gaps by time interval, respect role qualifications and travel buffers, and draft a privacy-friendly request for the slots that still need help.\n\nUse redacted text. These workflows have no connected accounts or live actions. Review names, quantities, estimates and times before use.",
+    "category": "Productivity",
+    "defaultPrompt": [
+      "Plan portraits for A+B, A+C, A+B+D, with B leaving in five minutes. Each takes two minutes.",
+      "Seat groups of 3, 2 and 2 at a four-seat and a three-seat table without splitting a group.",
+      "Check three accepted RSVPs. Two chose pasta, one has no meal yet. A vendor also needs a meal."
+    ],
+    "logo": "./assets/icon.png",
+    "composerIcon": "./assets/icon.png",
+    "developerName": "GOUT99",
+    "websiteURL": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/guest-list-desk",
+    "privacyPolicyURL": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/privacy",
+    "termsOfServiceURL": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/terms",
+    "brandColor": "#304FE8"
+  }
+}

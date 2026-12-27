@@ -1,0 +1,30 @@
+{
+  "name": "exam-practice-desk",
+  "version": "1.0.0",
+  "description": "Build a retry list from missed questions, make small recall cards from your own notes, distribute study sessions around deadlines and rehearse a thesis defense one question at a time.",
+  "author": {
+    "name": "GOUT99",
+    "url": "https://github.com/Gout999/bot-drawer"
+  },
+  "homepage": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/exam-practice-desk",
+  "repository": "https://github.com/Gout999/bot-drawer-plugins",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Exam Practice Desk",
+    "shortDescription": "Review mistakes and rehearse",
+    "longDescription": "Build a retry list from missed questions, make small recall cards from your own notes, distribute study sessions around deadlines and rehearse a thesis defense one question at a time.\n\nMistake Retry Log\nWork out what went wrong on a practice paper and choose what to retry first. Keep question numbers, marks lost and confidence separate. Get a small drill and a clear sign that the gap is closed.\n\nRecall Card Editor\nTurn short notes into questions with one clear answer each. Review duplicate fronts, conflicting answers and missing source links. Keep only the cards your notes can support.\n\nExam Slot Planner\nSee what fits before each exam. Distribute study blocks across the time you actually have, keep revision before the deadline and show the exact shortfall when the plan is too full.\n\nViva Evidence Drill\nRehearse one examiner question at a time. Connect a claim to its evidence, test an alternative explanation and practice answering without overstating what your project can show.\n\nUse redacted text. These workflows have no connected accounts or live actions. Review names, quantities, estimates and times before use.",
+    "category": "Education & Research",
+    "defaultPrompt": [
+      "I lost four marks to a sign slip and six to using the wrong rule. Make my next retry session.",
+      "From my own notes, draft recall cards. A primary key identifies a row. A foreign key references a key in another table.",
+      "I interviewed eight local volunteers about transit delays. Run a mock defense and ask only the first question."
+    ],
+    "logo": "./assets/icon.png",
+    "composerIcon": "./assets/icon.png",
+    "developerName": "GOUT99",
+    "websiteURL": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/exam-practice-desk",
+    "privacyPolicyURL": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/privacy",
+    "termsOfServiceURL": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/terms",
+    "brandColor": "#304FE8"
+  }
+}

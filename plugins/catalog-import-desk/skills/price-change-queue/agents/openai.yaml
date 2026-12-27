@@ -1,0 +1,4 @@
+interface:
+  display_name: "Price Change Queue"
+  short_description: "Compare SKU price updates"
+  default_prompt: "Compare selling prices in USD per unit. Old 007=10, 7=15, A=0, C=9. New 007=12, 7=15, A=5, D=9. Flag absolute changes of at least 20%."

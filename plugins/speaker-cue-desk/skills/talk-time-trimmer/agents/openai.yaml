@@ -1,0 +1,4 @@
+interface:
+  display_name: "Talk Time Trimmer"
+  short_description: "Fit a talk to a hard stop"
+  default_prompt: "Five minutes including a 30-second clip. My script is 610 words and I speak at 120 wpm. No other holds. How much must I cut?"

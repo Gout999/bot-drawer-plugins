@@ -1,0 +1,4 @@
+interface:
+  display_name: "Viva Evidence Drill"
+  short_description: "Practice a thesis defense"
+  default_prompt: "I interviewed eight volunteers from one neighborhood about delayed buses and coded their comments into three themes. Ask me a single mock defense question on sampling."

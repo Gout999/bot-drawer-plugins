@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blocked Task Map"
+  short_description: "Find missing dependencies"
+  default_prompt: "All tasks are open except A done. B needs D. D needs B. C needs A and B. E has no prerequisites. F needs missing code X."

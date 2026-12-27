@@ -1,0 +1,30 @@
+{
+  "name": "team-operations-desk",
+  "version": "1.0.0",
+  "description": "Keep meeting commitments separate from suggestions, trace project dependencies, document a repeatable process and turn source updates into a weekly status report with evidence.",
+  "author": {
+    "name": "GOUT99",
+    "url": "https://github.com/Gout999/bot-drawer"
+  },
+  "homepage": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/team-operations-desk",
+  "repository": "https://github.com/Gout999/bot-drawer-plugins",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Team Operations Desk",
+    "shortDescription": "Trace actions and blockers",
+    "longDescription": "Keep meeting commitments separate from suggestions, trace project dependencies, document a repeatable process and turn source updates into a weekly status report with evidence.\n\nMeeting Action Register\nTurn messy meeting notes into decisions, confirmed commitments and suggestions that still need an owner. Tie every item to a specific line and mark dates that depend on context.\n\nBlocked Task Map\nTrace a blocked task to unfinished work, a missing reference or a dependency loop. See what can start now and which single check would unblock the most downstream work.\n\nWalkthrough to SOP\nConvert an ordinary business walkthrough into a short operating procedure. Separate the usual path from exceptions, mark steps missing proof and give a new teammate a dry run to try.\n\nWeekly Change Brief\nCompare two weeks of project notes and draft a short update for leadership. Catch reopened work, dates that moved, blockers and items that simply fell out of the report.\n\nUse redacted text. These workflows have no connected accounts or live actions. Review names, quantities, estimates and times before use.",
+    "category": "Productivity",
+    "defaultPrompt": [
+      "Sort the meeting notes. Jo will send v2 on Friday. Someone could review stock. No decision on the vendor.",
+      "Find blockers. C needs A and B. A is done. B needs D. D needs B. E has no dependencies.",
+      "Turn a walkthrough into a checklist. If a bag is missing its code, stop. Otherwise scan it and confirm the count."
+    ],
+    "logo": "./assets/icon.png",
+    "composerIcon": "./assets/icon.png",
+    "developerName": "GOUT99",
+    "websiteURL": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/team-operations-desk",
+    "privacyPolicyURL": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/privacy",
+    "termsOfServiceURL": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/terms",
+    "brandColor": "#304FE8"
+  }
+}

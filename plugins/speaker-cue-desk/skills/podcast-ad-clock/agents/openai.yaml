@@ -1,0 +1,4 @@
+interface:
+  display_name: "Podcast Ad Clock"
+  short_description: "Check chapter drift from ads"
+  default_prompt: "Content markers 00:00, 03:00 and 10:00 on an ad-free master. Add a fixed 20s pre-roll and a variable 30\u201360s slot at master 05:00."

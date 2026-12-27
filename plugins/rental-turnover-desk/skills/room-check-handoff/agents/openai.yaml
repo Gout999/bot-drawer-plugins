@@ -1,0 +1,4 @@
+interface:
+  display_name: "Room Check Handoff"
+  short_description: "Find unchecked room tasks"
+  default_prompt: "Required codes A-desk and A-floor each need a separate evidence ID. A-desk is reported pass with reference P1. An unexpected A-sink is reported pass. No A-floor entry."

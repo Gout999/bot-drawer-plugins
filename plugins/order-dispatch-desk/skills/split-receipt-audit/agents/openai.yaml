@@ -1,0 +1,4 @@
+interface:
+  display_name: "Split Receipt Audit"
+  short_description: "Match partial deliveries"
+  default_prompt: "PO P1 line A ordered 120 units of Q. Receipt R1 row 01 shows 45 accepted. R2 row 01 shows 38 more. R3 row 01 for 4 appears twice. Each row is a separate event unless repeated."

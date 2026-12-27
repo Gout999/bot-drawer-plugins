@@ -1,0 +1,4 @@
+interface:
+  display_name: "Subtitle Drift Check"
+  short_description: "Re-time with two anchors"
+  default_prompt: "Subtitle time 10 seconds should be 11 in the video. Subtitle 110 should be 113. Predict the target for subtitle 60, then compare with observed video 62.4."

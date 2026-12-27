@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mistake Retry Log"
+  short_description: "Turn lost marks into retries"
+  default_prompt: "After a practice test I lost 2 marks on Q1 for a sign flip, 5 on Q2 for choosing the wrong method and 2 on Q4 for a sign flip. I have 15 minutes."

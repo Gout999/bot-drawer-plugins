@@ -1,0 +1,11 @@
+{
+  "name": "interview-practice-desk",
+  "version": "1.0.0",
+  "description": "Track applications without counting duplicates, check job requirements against your own evidence, choose interview stories and rehearse a concise spoken introduction.",
+  "author": {
+    "name": "GOUT99",
+    "url": "https://github.com/Gout999/bot-drawer"
+  },
+  "homepage": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/interview-practice-desk",
+  "repository": "https://github.com/Gout999/bot-drawer-plugins"
+}

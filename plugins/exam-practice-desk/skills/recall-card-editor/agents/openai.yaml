@@ -1,0 +1,4 @@
+interface:
+  display_name: "Recall Card Editor"
+  short_description: "Check flashcards for clarity"
+  default_prompt: "Note 1 says a triangle has three sides. Note 2 says a square has four equal sides and four right angles. Create up to five single-focus cards and include note numbers."

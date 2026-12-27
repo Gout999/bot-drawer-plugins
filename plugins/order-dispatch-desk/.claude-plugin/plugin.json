@@ -1,0 +1,11 @@
+{
+  "name": "order-dispatch-desk",
+  "version": "1.0.0",
+  "description": "Group open order lines into a pick list, compare a purchase order to split deliveries, test a uniform carton layout and estimate billable weight using your carrier rules.",
+  "author": {
+    "name": "GOUT99",
+    "url": "https://github.com/Gout999/bot-drawer"
+  },
+  "homepage": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/order-dispatch-desk",
+  "repository": "https://github.com/Gout999/bot-drawer-plugins"
+}

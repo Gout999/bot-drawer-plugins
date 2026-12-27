@@ -1,0 +1,30 @@
+{
+  "name": "maker-order-desk",
+  "version": "1.0.0",
+  "description": "Check personalization before making an item, group garments for printing and packing, compare listings across stores, or compare vendor bids at the quantity you actually need.",
+  "author": {
+    "name": "GOUT99",
+    "url": "https://github.com/Gout999/bot-drawer"
+  },
+  "homepage": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/maker-order-desk",
+  "repository": "https://github.com/Gout999/bot-drawer-plugins",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Maker Order Desk",
+    "shortDescription": "Check orders, stock and quotes",
+    "longDescription": "Check personalization before making an item, group garments for printing and packing, compare listings across stores, or compare vendor bids at the quantity you actually need.\n\nCustom Order Proof\nCheck a custom order before printing, engraving or stitching. Compare buyer messages with your options, catch spelling or quantity conflicts, and get one clear question for the buyer plus a production card. Works with pasted text. No store access or order changes.\n\nTeam Print Roster\nTurn a redacted apparel order into a print queue, size totals and a packing list. Keep jersey numbers like 07 intact, flag unconfirmed sizes and trace each unit back to a bag ID.\n\nCrosslist Stock Check\nPaste two inventory exports or short listing lists. Find sold one-offs still active elsewhere, duplicates and items missing from a channel. See the source row behind each flag. Designed for resellers comparing marketplaces by hand. It never connects to a store or delists anything.\n\nPack Quote Compare\nNormalize supplier quotes with different pack sizes, minimum orders, freight and setup costs. See how much you would actually need to buy, how many pieces would be left over and which missing fee could change the result.\n\nUse redacted text. These workflows have no connected accounts or live actions. Review names, quantities, estimates and times before use.",
+    "category": "Business & Operations",
+    "defaultPrompt": [
+      "Check a two-mug order. The order says Ana and Léa, the last note says Lea in gold. One ink per mug. What do I ask?",
+      "I need 110 units. Compare USD 20 per 25 plus 9 freight against USD 35 per 40 delivered. No other fees.",
+      "One unit of SKU 007 sold on A but is still active on B. SKU 7 is active on C. Reconcile these snapshots."
+    ],
+    "logo": "./assets/icon.png",
+    "composerIcon": "./assets/icon.png",
+    "developerName": "GOUT99",
+    "websiteURL": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/maker-order-desk",
+    "privacyPolicyURL": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/privacy",
+    "termsOfServiceURL": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/terms",
+    "brandColor": "#304FE8"
+  }
+}

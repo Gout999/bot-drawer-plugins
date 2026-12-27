@@ -1,0 +1,4 @@
+interface:
+  display_name: "Linen Return Clock"
+  short_description: "Count clean items by deadline"
+  default_prompt: "At the start there are 3 clean bath towels. Two rooms need 2 each at 14:00. A confirmed return of 2 clean towels is available at 14:30. No reserve."

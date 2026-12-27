@@ -1,0 +1,30 @@
+{
+  "name": "subtitle-review-desk",
+  "version": "1.0.0",
+  "description": "Check reading speed and overlapping captions, calculate a two-point timing correction, compare source and translated cues, and flag terminology differences using a supplied glossary.",
+  "author": {
+    "name": "GOUT99",
+    "url": "https://github.com/Gout999/bot-drawer"
+  },
+  "homepage": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/subtitle-review-desk",
+  "repository": "https://github.com/Gout999/bot-drawer-plugins",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Subtitle Review Desk",
+    "shortDescription": "Check captions and timing",
+    "longDescription": "Check reading speed and overlapping captions, calculate a two-point timing correction, compare source and translated cues, and flag terminology differences using a supplied glossary.\n\nCaption Speed Review\nCheck supplied captions for overlaps, out-of-order timing, short gaps and reading speed. Use your own delivery limits and see the exact cues that require an editor.\n\nSubtitle Drift Check\nDiagnose a constant offset or gradual drift from two matched points. Test a third point before shifting the entire SRT and flag timing that would fall below zero.\n\nBilingual Cue Check\nReconcile two subtitle drafts by cue ID, compare time boundaries and list missing, empty, extra or duplicated rows. Keep legitimate splits and merges open for review.\n\nGlossary Spot Check\nCheck short bilingual segments against a supplied glossary. Trace missing names, conflicting instructions and possible wording changes to the rows that need a translator.\n\nUse redacted text. These workflows have no connected accounts or live actions. Review names, quantities, estimates and times before use.",
+    "category": "Creativity",
+    "defaultPrompt": [
+      "A caption starts at 00:02 and ends at 00:04 with 40 visible characters. Our limit is 17 per second. Check it.",
+      "A cue at 10 seconds should be at 11. A cue at 110 should be at 113. What happens to a cue at 60?",
+      "Compare source cue IDs 1, 2, 3 and 4 with target IDs 1, 2, 4 and 4. Which need review?"
+    ],
+    "logo": "./assets/icon.png",
+    "composerIcon": "./assets/icon.png",
+    "developerName": "GOUT99",
+    "websiteURL": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/subtitle-review-desk",
+    "privacyPolicyURL": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/privacy",
+    "termsOfServiceURL": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/terms",
+    "brandColor": "#304FE8"
+  }
+}

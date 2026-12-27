@@ -1,0 +1,30 @@
+{
+  "name": "client-revision-desk",
+  "version": "1.0.0",
+  "description": "Respond to extra requests, reconcile conflicting stakeholder notes, map time-coded edits across video revisions and turn a folder list into a clear client handoff.",
+  "author": {
+    "name": "GOUT99",
+    "url": "https://github.com/Gout999/bot-drawer"
+  },
+  "homepage": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/client-revision-desk",
+  "repository": "https://github.com/Gout999/bot-drawer-plugins",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Client Revision Desk",
+    "shortDescription": "Manage creative handoffs",
+    "longDescription": "Respond to extra requests, reconcile conflicting stakeholder notes, map time-coded edits across video revisions and turn a folder list into a clear client handoff.\n\nScope Reply Desk\nIs that last edit a fix, a revision or a new deliverable? Paste the original brief and the client’s new request. Get a short reply you can send, a private change log and a cost check using only rates you supply. Built for freelancers and small studios. Drafts only.\n\nFeedback Decision Log\nMerge scattered comments into a revision list with source IDs. Separate genuine conflicts from requests that can coexist. Get an approval question for each blocker and a short recap for the client.\n\nBrand File Handoff\nCompare promised assets with a folder listing. Catch missing variants and old exports, draft clearer filenames, and write a client guide that distinguishes confirmed file properties from things the designer still needs to check.\n\nVideo Note Mapper\nTranslate reviewer notes from one video cut to the next. Flag comments inside deleted footage, split notes that cross a cut and keep comments from different timelines separate. Works with timecoded text.\n\nUse redacted text. These workflows have no connected accounts or live actions. Review names, quantities, estimates and times before use.",
+    "category": "Creativity",
+    "defaultPrompt": [
+      "I owe one poster. I made a typo. The client also wants three new sizes. Draft a response.",
+      "One reviewer wants the logo larger, another wants more white space. Make a decision log.",
+      "Check my handoff. Agreed files are a white SVG and black PNG. My folder has mark.svg and mark-v2.jpg."
+    ],
+    "logo": "./assets/icon.png",
+    "composerIcon": "./assets/icon.png",
+    "developerName": "GOUT99",
+    "websiteURL": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/client-revision-desk",
+    "privacyPolicyURL": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/privacy",
+    "termsOfServiceURL": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/terms",
+    "brandColor": "#304FE8"
+  }
+}

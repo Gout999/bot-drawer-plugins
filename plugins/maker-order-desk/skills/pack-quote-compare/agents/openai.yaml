@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pack Quote Compare"
+  short_description: "Compare real order quantities"
+  default_prompt: "Need 110 matching mailers. A sells packs of 25 for USD 20, minimum 100 pieces, plus USD 9 freight. B sells packs of 40 for USD 35 delivered. No other fees."

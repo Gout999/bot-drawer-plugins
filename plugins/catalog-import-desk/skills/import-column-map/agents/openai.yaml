@@ -1,0 +1,4 @@
+interface:
+  display_name: "Import Column Map"
+  short_description: "Map supplier file headings"
+  default_prompt: "Source headers are item_code, name, cost, shade. Target requires SKU, name, retail, color. Confirmed aliases are item_code to SKU and shade to color. Map them."

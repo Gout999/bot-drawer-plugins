@@ -1,0 +1,4 @@
+interface:
+  display_name: "Parcel Weight Check"
+  short_description: "Compare actual and DIM weight"
+  default_prompt: "One parcel measures 40 \u00d7 30 \u00d7 25 cm and weighs 4 kg packed. Apply divisor 5000 cm\u00b3/kg and round the higher result up to a full kg. No minimum or length rounding."

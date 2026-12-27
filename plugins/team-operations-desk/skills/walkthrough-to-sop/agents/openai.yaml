@@ -1,0 +1,4 @@
+interface:
+  display_name: "Walkthrough to SOP"
+  short_description: "Turn demos into checklists"
+  default_prompt: "The operator checks each parcel label. If the order code is missing, set the bag aside for the lead. Otherwise scan it, compare the displayed count to the packing list and move matching bags to the ready shelf."

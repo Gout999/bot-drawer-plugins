@@ -1,0 +1,4 @@
+interface:
+  display_name: "Table Seat Fix"
+  short_description: "Fit groups without splitting"
+  default_prompt: "Tables Oak 4 and Pine 3. Groups A3, B2, C2 must stay intact. A must not share with B. Assign everyone."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Video Note Mapper"
+  short_description: "Remap notes across edits"
+  default_prompt: "Map V1 notes 00:05, 00:12, 00:15 and 00:30 to V2. Remove [00:10,00:15) and insert 3 seconds at 00:20. All edits use V1."

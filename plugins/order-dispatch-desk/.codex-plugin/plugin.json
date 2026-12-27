@@ -1,0 +1,30 @@
+{
+  "name": "order-dispatch-desk",
+  "version": "1.0.0",
+  "description": "Group open order lines into a pick list, compare a purchase order to split deliveries, test a uniform carton layout and estimate billable weight using your carrier rules.",
+  "author": {
+    "name": "GOUT99",
+    "url": "https://github.com/Gout999/bot-drawer"
+  },
+  "homepage": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/order-dispatch-desk",
+  "repository": "https://github.com/Gout999/bot-drawer-plugins",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Order Dispatch Desk",
+    "shortDescription": "Check a shipment before pickup",
+    "longDescription": "Group open order lines into a pick list, compare a purchase order to split deliveries, test a uniform carton layout and estimate billable weight using your carrier rules.\n\nOpen Order Pick List\nTurn active order lines into a bin-by-bin pick sheet and an order breakdown. Subtract fulfilled units, hold repeated line IDs and keep the original SKU strings intact.\n\nSplit Receipt Audit\nMatch delivery lines to purchase-order lines and flag overages, shortfalls, unknown items and repeated receipt records. Keep separate order lines even when their item code matches.\n\nCarton Grid Check\nSee how many identical boxes fit in a rectangular carton with uniform rotations, required wall clearance and a specified upright rule. Compare the best arrangement with a simple volume bound.\n\nParcel Weight Check\nApply a carrier divisor and billing increment to measured parcels. Compare actual weight with dimensional weight and see how rounding each parcel changes the total.\n\nUse redacted text. These workflows have no connected accounts or live actions. Review names, quantities, estimates and times before use.",
+    "category": "Business & Operations",
+    "defaultPrompt": [
+      "Two active orders need two and three navy bags respectively. One item has already shipped. What still needs picking?",
+      "A purchase order for 120 units has two separate receipts for 45 and 38. How many units are open?",
+      "Compare actual weight of 4 kg to a 40 × 30 × 25 cm box using 5000 cubic cm per kg, rounded up to whole kg."
+    ],
+    "logo": "./assets/icon.png",
+    "composerIcon": "./assets/icon.png",
+    "developerName": "GOUT99",
+    "websiteURL": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/order-dispatch-desk",
+    "privacyPolicyURL": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/privacy",
+    "termsOfServiceURL": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/terms",
+    "brandColor": "#304FE8"
+  }
+}

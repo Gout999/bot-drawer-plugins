@@ -1,0 +1,4 @@
+interface:
+  display_name: "Brand File Handoff"
+  short_description: "Check final design files"
+  default_prompt: "Promised a white SVG and a black PNG. Folder has mark.svg, mark-black-v2.jpg and mark-old.png. Only v2 approved. Check the handoff."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Transcript Chapters"
+  short_description: "Build chapters from timecodes"
+  default_prompt: "Excerpt. 03:12 Setup for a rainy street shoot. 03:31 Keeping the lens dry. 09:08 Backing up files. 13:44 Picking final frames. Make chapters."

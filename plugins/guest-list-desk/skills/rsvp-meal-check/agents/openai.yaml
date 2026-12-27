@@ -1,0 +1,4 @@
+interface:
+  display_name: "RSVP Meal Check"
+  short_description: "Reconcile headcount and meals"
+  default_prompt: "Plated. A accepts for two, one fish, one blank. B declines but selected fish. C is pending for one. Photographer needs a vendor meal. All attendees eat."

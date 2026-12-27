@@ -1,0 +1,4 @@
+interface:
+  display_name: "Story Bank Coverage"
+  short_description: "Match examples to questions"
+  default_prompt: "Questions need distinct stories on teamwork, conflict and learning. A has teamwork and conflict. B has teamwork. C has learning. What assignment avoids repeating a story?"

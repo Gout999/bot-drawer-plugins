@@ -1,0 +1,11 @@
+{
+  "name": "catalog-import-desk",
+  "version": "1.0.0",
+  "description": "Check a product file before a bulk change. Find duplicate variants, match image names to exact SKUs, compare two price lists and map a supplier sheet to a sample export.",
+  "author": {
+    "name": "GOUT99",
+    "url": "https://github.com/Gout999/bot-drawer"
+  },
+  "homepage": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/catalog-import-desk",
+  "repository": "https://github.com/Gout999/bot-drawer-plugins"
+}

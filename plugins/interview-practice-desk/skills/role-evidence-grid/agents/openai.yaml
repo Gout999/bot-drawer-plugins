@@ -1,0 +1,4 @@
+interface:
+  display_name: "Role Evidence Grid"
+  short_description: "Back each claim with evidence"
+  default_prompt: "A role requires SQL and prefers BI dashboards. My course project used SQL joins to reconcile two forms. A teammate built the dashboard. Write a truthful bullet and list gaps."

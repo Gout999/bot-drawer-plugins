@@ -1,0 +1,4 @@
+interface:
+  display_name: "Crosslist Stock Check"
+  short_description: "Catch sold items still listed"
+  default_prompt: "One physical unit each. A SKU 007 red sold, 008 blue live. B SKU 007 red active, 8 blue active. SKUs use leading zeros."

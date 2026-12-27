@@ -1,0 +1,4 @@
+interface:
+  display_name: "Restock by Property"
+  short_description: "Order whole packs per unit"
+  default_prompt: "A needs 5 soaps and has 2. B needs 4 identical soaps and has 2. There are no receipts or reserve. Six units per pack, separate property stock."

@@ -1,0 +1,11 @@
+{
+  "name": "client-revision-desk",
+  "version": "1.0.0",
+  "description": "Respond to extra requests, reconcile conflicting stakeholder notes, map time-coded edits across video revisions and turn a folder list into a clear client handoff.",
+  "author": {
+    "name": "GOUT99",
+    "url": "https://github.com/Gout999/bot-drawer"
+  },
+  "homepage": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/client-revision-desk",
+  "repository": "https://github.com/Gout999/bot-drawer-plugins"
+}

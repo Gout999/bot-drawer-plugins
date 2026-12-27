@@ -1,0 +1,4 @@
+interface:
+  display_name: "Carton Grid Check"
+  short_description: "Test six carton orientations"
+  default_prompt: "Inside dimensions 30 \u00d7 20 \u00d7 12 cm. Unit exterior 10 \u00d7 5 \u00d7 6 cm. No clearance or spacing. Keep the 6 cm side vertical. Pack 49 pieces."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Meeting Action Register"
+  short_description: "Separate offers from promises"
+  default_prompt: "Meeting notes. L1 Pat suggests a brochure. L2 Jo asks Kai to send a quote. L3 Kai says I\u2019ll send the quote tomorrow. L4 The team agrees on blue. No meeting date supplied."

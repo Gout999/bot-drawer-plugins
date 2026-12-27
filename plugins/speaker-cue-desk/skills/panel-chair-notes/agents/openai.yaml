@@ -1,0 +1,4 @@
+interface:
+  display_name: "Panel Chair Notes"
+  short_description: "Moderate a timed discussion"
+  default_prompt: "30 minutes on running a community garden. Three speakers. Opening 2, audience Q&A 8 and final 2 are fixed. Include moderator transitions."

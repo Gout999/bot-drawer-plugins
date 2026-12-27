@@ -1,0 +1,4 @@
+interface:
+  display_name: "Scope Reply Desk"
+  short_description: "Reply to extra client requests"
+  default_prompt: "One poster. One round included and used. I misspelled the venue. They want it fixed plus three story sizes, 2 hours total at a client rate of $45 per hour. Write my reply."

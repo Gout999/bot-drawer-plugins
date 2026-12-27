@@ -1,0 +1,30 @@
+{
+  "name": "interview-practice-desk",
+  "version": "1.0.0",
+  "description": "Track applications without counting duplicates, check job requirements against your own evidence, choose interview stories and rehearse a concise spoken introduction.",
+  "author": {
+    "name": "GOUT99",
+    "url": "https://github.com/Gout999/bot-drawer"
+  },
+  "homepage": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/interview-practice-desk",
+  "repository": "https://github.com/Gout999/bot-drawer-plugins",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Interview Practice Desk",
+    "shortDescription": "Prepare credible examples",
+    "longDescription": "Track applications without counting duplicates, check job requirements against your own evidence, choose interview stories and rehearse a concise spoken introduction.\n\nApplication Evidence Log\nReconcile application records from job boards and employer portals. Keep a prepared draft, a submit attempt, a receipt and an interview separate. Flag repeat listings and gaps in evidence.\n\nRole Evidence Grid\nCompare a job description to your own project notes. Separate supported claims, adjacent experience and gaps. Draft one honest résumé line with a source for every concrete detail.\n\nStory Bank Coverage\nPlan a set of behavioral interview answers from your own stories. See which competencies have a backup example and which rely on a single project. Practice one follow-up at a time.\n\nInterview Intro Clock\nTrim a rambling answer to “Tell me about yourself.” Protect one concrete example and a relevant reason for applying. Estimate the length using your own pace and pauses.\n\nUse redacted text. These workflows have no connected accounts or live actions. Review names, quantities, estimates and times before use.",
+    "category": "Productivity",
+    "defaultPrompt": [
+      "I saved the same job ID twice from two boards. The portal says submitted. How should I record this?",
+      "Map a role asking for SQL and dashboard work to a class project where I designed tables and wrote joins.",
+      "I need a 45-second introduction. My main example is a course project converting workshop signups into a roster."
+    ],
+    "logo": "./assets/icon.png",
+    "composerIcon": "./assets/icon.png",
+    "developerName": "GOUT99",
+    "websiteURL": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/interview-practice-desk",
+    "privacyPolicyURL": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/privacy",
+    "termsOfServiceURL": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/terms",
+    "brandColor": "#304FE8"
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Exam Slot Planner"
+  short_description: "Fit study blocks to deadlines"
+  default_prompt: "Free study blocks on days 1, 2, 3 are 2, 1, 5. Algebra needs four blocks by the end of day 2. History needs three by day 3. Can I fit them?"

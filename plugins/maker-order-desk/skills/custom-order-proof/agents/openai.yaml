@@ -1,0 +1,4 @@
+interface:
+  display_name: "Custom Order Proof"
+  short_description: "Check details before making"
+  default_prompt: "Two navy mugs. One name and one ink each. Order says Ana and L\u00e9a. Message says \u2018Lea in gold please\u2019. Options are gold or white. Draft my question."

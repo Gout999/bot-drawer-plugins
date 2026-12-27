@@ -1,0 +1,88 @@
+{
+  "name": "bot-drawer",
+  "owner": {
+    "name": "GOUT99"
+  },
+  "metadata": {
+    "description": "Focused, example-driven skills for shops, creative work, events, study and interviews."
+  },
+  "plugins": [
+    {
+      "name": "catalog-import-desk",
+      "source": "./plugins/catalog-import-desk",
+      "version": "1.0.0",
+      "description": "Check a product file before a bulk change. Find duplicate variants, match image names to exact SKUs, compare two price lists and map a supplier sheet to a sample export.",
+      "category": "Business & Operations"
+    },
+    {
+      "name": "client-revision-desk",
+      "source": "./plugins/client-revision-desk",
+      "version": "1.0.0",
+      "description": "Respond to extra requests, reconcile conflicting stakeholder notes, map time-coded edits across video revisions and turn a folder list into a clear client handoff.",
+      "category": "Creativity"
+    },
+    {
+      "name": "exam-practice-desk",
+      "source": "./plugins/exam-practice-desk",
+      "version": "1.0.0",
+      "description": "Build a retry list from missed questions, make small recall cards from your own notes, distribute study sessions around deadlines and rehearse a thesis defense one question at a time.",
+      "category": "Education & Research"
+    },
+    {
+      "name": "guest-list-desk",
+      "source": "./plugins/guest-list-desk",
+      "version": "1.0.0",
+      "description": "Plan group portraits, check table assignments, count meal choices and fill volunteer shifts. Keep attendance constraints visible and private notes out of public call sheets.",
+      "category": "Productivity"
+    },
+    {
+      "name": "interview-practice-desk",
+      "source": "./plugins/interview-practice-desk",
+      "version": "1.0.0",
+      "description": "Track applications without counting duplicates, check job requirements against your own evidence, choose interview stories and rehearse a concise spoken introduction.",
+      "category": "Productivity"
+    },
+    {
+      "name": "maker-order-desk",
+      "source": "./plugins/maker-order-desk",
+      "version": "1.0.0",
+      "description": "Check personalization before making an item, group garments for printing and packing, compare listings across stores, or compare vendor bids at the quantity you actually need.",
+      "category": "Business & Operations"
+    },
+    {
+      "name": "order-dispatch-desk",
+      "source": "./plugins/order-dispatch-desk",
+      "version": "1.0.0",
+      "description": "Group open order lines into a pick list, compare a purchase order to split deliveries, test a uniform carton layout and estimate billable weight using your carrier rules.",
+      "category": "Business & Operations"
+    },
+    {
+      "name": "rental-turnover-desk",
+      "source": "./plugins/rental-turnover-desk",
+      "version": "1.0.0",
+      "description": "Test a cleaner’s route against arrival deadlines, count linen still in the wash, reconcile room checks and make a restock list for several properties. Use anonymous unit codes.",
+      "category": "Business & Operations"
+    },
+    {
+      "name": "speaker-cue-desk",
+      "source": "./plugins/speaker-cue-desk",
+      "version": "1.0.0",
+      "description": "Fit a presentation to a hard stop, chair a panel, turn timestamped transcripts into chapter notes and check how inserted or removed audio affects chapter markers.",
+      "category": "Creativity"
+    },
+    {
+      "name": "subtitle-review-desk",
+      "source": "./plugins/subtitle-review-desk",
+      "version": "1.0.0",
+      "description": "Check reading speed and overlapping captions, calculate a two-point timing correction, compare source and translated cues, and flag terminology differences using a supplied glossary.",
+      "category": "Creativity"
+    },
+    {
+      "name": "team-operations-desk",
+      "source": "./plugins/team-operations-desk",
+      "version": "1.0.0",
+      "description": "Keep meeting commitments separate from suggestions, trace project dependencies, document a repeatable process and turn source updates into a weekly status report with evidence.",
+      "category": "Productivity"
+    }
+  ]
+}

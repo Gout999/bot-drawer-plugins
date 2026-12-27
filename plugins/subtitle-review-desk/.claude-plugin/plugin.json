@@ -1,0 +1,11 @@
+{
+  "name": "subtitle-review-desk",
+  "version": "1.0.0",
+  "description": "Check reading speed and overlapping captions, calculate a two-point timing correction, compare source and translated cues, and flag terminology differences using a supplied glossary.",
+  "author": {
+    "name": "GOUT99",
+    "url": "https://github.com/Gout999/bot-drawer"
+  },
+  "homepage": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/subtitle-review-desk",
+  "repository": "https://github.com/Gout999/bot-drawer-plugins"
+}

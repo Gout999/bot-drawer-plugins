@@ -1,0 +1,11 @@
+{
+  "name": "guest-list-desk",
+  "version": "1.0.0",
+  "description": "Plan group portraits, check table assignments, count meal choices and fill volunteer shifts. Keep attendance constraints visible and private notes out of public call sheets.",
+  "author": {
+    "name": "GOUT99",
+    "url": "https://github.com/Gout999/bot-drawer"
+  },
+  "homepage": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/guest-list-desk",
+  "repository": "https://github.com/Gout999/bot-drawer-plugins"
+}

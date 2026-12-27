@@ -1,0 +1,4 @@
+interface:
+  display_name: "Turnover Route Check"
+  short_description: "Test a cleaner\u2019s route"
+  default_prompt: "The team starts at 11:00. Unit A opens then, needs 90 minutes and is due by 13:00. Unit B opens at noon, is 20 minutes from A and needs 75 minutes before 14:00. No other buffers."

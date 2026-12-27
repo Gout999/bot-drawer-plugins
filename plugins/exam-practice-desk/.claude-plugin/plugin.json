@@ -1,0 +1,11 @@
+{
+  "name": "exam-practice-desk",
+  "version": "1.0.0",
+  "description": "Build a retry list from missed questions, make small recall cards from your own notes, distribute study sessions around deadlines and rehearse a thesis defense one question at a time.",
+  "author": {
+    "name": "GOUT99",
+    "url": "https://github.com/Gout999/bot-drawer"
+  },
+  "homepage": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/exam-practice-desk",
+  "repository": "https://github.com/Gout999/bot-drawer-plugins"
+}
