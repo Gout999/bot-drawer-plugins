@@ -1,0 +1,4 @@
+interface:
+  display_name: "League Table Audit"
+  short_description: "Calculate points and show ties"
+  default_prompt: "Teams A, B and C play once each. A beats B 2\u20130, B beats C 2\u20131 and C beats A 1\u20130. A win earns three, a draw one and a loss zero. No tie-break is specified."

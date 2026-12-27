@@ -1,0 +1,11 @@
+{
+  "name": "support-queue-desk",
+  "version": "1.0.0",
+  "description": "Reconcile ticket counts, count staffed minutes to first reply, check template placeholders and compare issue rates across periods. Work from anonymized exports.",
+  "author": {
+    "name": "GOUT99",
+    "url": "https://github.com/Gout999/bot-drawer"
+  },
+  "homepage": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/support-queue-desk",
+  "repository": "https://github.com/Gout999/bot-drawer-plugins"
+}

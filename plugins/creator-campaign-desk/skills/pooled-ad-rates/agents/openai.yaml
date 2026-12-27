@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pooled Ad Rates"
+  short_description: "Blend campaign rates correctly"
+  default_prompt: "Two non-overlapping placements use USD and the same click definition. A spent $10 for 1,000 impressions and 20 clicks. B spent $90 for 9,000 impressions and 45 clicks."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Spool Remainder"
+  short_description: "Check filament before a batch"
+  default_prompt: "Spool A weighs 415 g with an empty spool weight of 205 g. Keep 15 g in reserve. Two planned plates need 125 g and 78 g from A, including supports."

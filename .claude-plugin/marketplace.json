@@ -29,10 +29,24 @@
       "category": "Creativity"
     },
     {
+      "name": "club-tournament-desk",
+      "source": "./plugins/club-tournament-desk",
+      "version": "1.0.0",
+      "description": "Make a round robin, check a court schedule for clashes, calculate a table from completed scores and size an elimination draw. Use team codes only.",
+      "category": "Productivity"
+    },
+    {
       "name": "craft-fair-desk",
       "source": "./plugins/craft-fair-desk",
       "version": "1.0.0",
       "description": "Estimate the sales mix needed to cover a booth, fit production batches into available time, compare wholesale quotes to your unit costs and reconcile the end-of-day stock count.",
+      "category": "Business & Operations"
+    },
+    {
+      "name": "creator-campaign-desk",
+      "source": "./plugins/creator-campaign-desk",
+      "version": "1.0.0",
+      "description": "Turn a campaign tracker into a list of overdue posts, missing files and tracking labels to review. Recalculate pooled campaign rates from supplied totals.",
       "category": "Business & Operations"
     },
     {
@@ -78,6 +92,13 @@
       "category": "Creativity"
     },
     {
+      "name": "print-batch-desk",
+      "source": "./plugins/print-batch-desk",
+      "version": "1.0.0",
+      "description": "Check filament by weight, estimate a batch from slicer totals, assign plates across printers and count how many complete kits pass inspection.",
+      "category": "Business & Operations"
+    },
+    {
       "name": "rental-turnover-desk",
       "source": "./plugins/rental-turnover-desk",
       "version": "1.0.0",
@@ -104,6 +125,13 @@
       "version": "1.0.0",
       "description": "Check reading speed and overlapping captions, calculate a two-point timing correction, compare source and translated cues, and flag terminology differences using a supplied glossary.",
       "category": "Creativity"
+    },
+    {
+      "name": "support-queue-desk",
+      "source": "./plugins/support-queue-desk",
+      "version": "1.0.0",
+      "description": "Reconcile ticket counts, count staffed minutes to first reply, check template placeholders and compare issue rates across periods. Work from anonymized exports.",
+      "category": "Business & Operations"
     },
     {
       "name": "team-operations-desk",

@@ -1,0 +1,30 @@
+{
+  "name": "print-batch-desk",
+  "version": "1.0.0",
+  "description": "Check filament by weight, estimate a batch from slicer totals, assign plates across printers and count how many complete kits pass inspection.",
+  "author": {
+    "name": "GOUT99",
+    "url": "https://github.com/Gout999/bot-drawer"
+  },
+  "homepage": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/print-batch-desk",
+  "repository": "https://github.com/Gout999/bot-drawer-plugins",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Print Batch Desk",
+    "shortDescription": "Cost and plan 3D print jobs",
+    "longDescription": "Check filament by weight, estimate a batch from slicer totals, assign plates across printers and count how many complete kits pass inspection.\n\nSpool Remainder\nWeigh a spool, subtract the matching empty spool and a chosen reserve, then compare the balance with the slicer estimate. Keep colors and materials separate.\n\nSlicer Cost Sheet\nTurn slicer grams and print time into a transparent cost subtotal. Apply per-plate fees, active finishing time and a one-time setup separately, then show the cost per delivered part.\n\nPlate Queue Plan\nAssign whole jobs to eligible printers in a fixed priority order. Include current busy time and reset gaps, then show waiting time and the last finish against a deadline.\n\nKit Part Yield\nReconcile accepted pieces, rejects and prior stock against one parts list. Find the component limiting finished kits and count missing pieces by type.\n\nUse redacted text. These workflows have no connected accounts or live actions. Review names, quantities, estimates and times before use.",
+    "category": "Business & Operations",
+    "defaultPrompt": [
+      "Do I have enough usable filament left for this job?",
+      "Show a quote from slicer time and weight with a separate setup fee.",
+      "Compare finished parts with the quantities in a complete kit."
+    ],
+    "logo": "./assets/icon.png",
+    "composerIcon": "./assets/icon.png",
+    "developerName": "GOUT99",
+    "websiteURL": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/print-batch-desk",
+    "privacyPolicyURL": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/privacy",
+    "termsOfServiceURL": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/terms",
+    "brandColor": "#304FE8"
+  }
+}

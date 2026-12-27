@@ -1,0 +1,4 @@
+interface:
+  display_name: "Creator Asset Check"
+  short_description: "Find missing files by version"
+  default_prompt: "Clip C7 needs raw revision 1, edit revision 3 and captions revision 2. Received raw 1 as F1, edit 2 as F2 and edit 4 as F3."

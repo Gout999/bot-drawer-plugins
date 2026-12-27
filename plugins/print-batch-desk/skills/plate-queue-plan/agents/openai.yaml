@@ -1,0 +1,4 @@
+interface:
+  display_name: "Plate Queue Plan"
+  short_description: "Assign plates across printers"
+  default_prompt: "Printer A is ready at minute 0 and B at 20. Reset takes 5 minutes between jobs. Run plates in this order. X takes 40 minutes on either, Y takes 30 on A only, Z takes 20 on either. Deadline is minute 70."

@@ -1,0 +1,11 @@
+{
+  "name": "club-tournament-desk",
+  "version": "1.0.0",
+  "description": "Make a round robin, check a court schedule for clashes, calculate a table from completed scores and size an elimination draw. Use team codes only.",
+  "author": {
+    "name": "GOUT99",
+    "url": "https://github.com/Gout999/bot-drawer"
+  },
+  "homepage": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/club-tournament-desk",
+  "repository": "https://github.com/Gout999/bot-drawer-plugins"
+}

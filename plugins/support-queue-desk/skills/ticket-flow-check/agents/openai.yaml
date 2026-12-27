@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ticket Flow Check"
+  short_description: "Reconcile backlog by ticket ID"
+  default_prompt: "Opening queue A and B. In order, event 1 resolves A, 2 creates C and 3 reopens A. The final export lists A, C and D."

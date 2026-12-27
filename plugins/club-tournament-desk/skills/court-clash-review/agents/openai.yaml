@@ -1,0 +1,4 @@
+interface:
+  display_name: "Court Clash Review"
+  short_description: "Find overlaps and rest gaps"
+  default_prompt: "M1 on court 1 pairs A and B from minute 0 to 20. M2 on court 2 pairs A and C from 18 to 35. M3 on court 1 pairs D and E from 20 to 40. Require five minutes for teams and two for courts."

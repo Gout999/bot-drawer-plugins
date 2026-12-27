@@ -1,0 +1,11 @@
+{
+  "name": "creator-campaign-desk",
+  "version": "1.0.0",
+  "description": "Turn a campaign tracker into a list of overdue posts, missing files and tracking labels to review. Recalculate pooled campaign rates from supplied totals.",
+  "author": {
+    "name": "GOUT99",
+    "url": "https://github.com/Gout999/bot-drawer"
+  },
+  "homepage": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/creator-campaign-desk",
+  "repository": "https://github.com/Gout999/bot-drawer-plugins"
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Staffed Reply Clock"
+  short_description: "Measure time in staffed shifts"
+  default_prompt: "Staffed shifts on 2027-06-02 are 09:00\u201312:00 and 13:00\u201317:00. A opens at 11:50 and receives a human reply at 13:15. B opens at 11:40 and is still waiting at 13:20. The target is 30 staffed minutes."

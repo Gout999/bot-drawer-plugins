@@ -1,0 +1,4 @@
+interface:
+  display_name: "Slicer Cost Sheet"
+  short_description: "Separate plate and job costs"
+  default_prompt: "Make eight desk clips in two identical runs. Each run uses 160 g at $25 per kg, takes 120 machine minutes at $3 per hour and costs $1 in other run fees. The order needs 30 minutes of finishing at $18 per hour and one $5 setup."

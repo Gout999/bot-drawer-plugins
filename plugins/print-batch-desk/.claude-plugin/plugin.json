@@ -1,0 +1,11 @@
+{
+  "name": "print-batch-desk",
+  "version": "1.0.0",
+  "description": "Check filament by weight, estimate a batch from slicer totals, assign plates across printers and count how many complete kits pass inspection.",
+  "author": {
+    "name": "GOUT99",
+    "url": "https://github.com/Gout999/bot-drawer"
+  },
+  "homepage": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/print-batch-desk",
+  "repository": "https://github.com/Gout999/bot-drawer-plugins"
+}

@@ -1,0 +1,30 @@
+{
+  "name": "creator-campaign-desk",
+  "version": "1.0.0",
+  "description": "Turn a campaign tracker into a list of overdue posts, missing files and tracking labels to review. Recalculate pooled campaign rates from supplied totals.",
+  "author": {
+    "name": "GOUT99",
+    "url": "https://github.com/Gout999/bot-drawer"
+  },
+  "homepage": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/creator-campaign-desk",
+  "repository": "https://github.com/Gout999/bot-drawer-plugins",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Creator Campaign Desk",
+    "shortDescription": "Check briefs, links and posts",
+    "longDescription": "Turn a campaign tracker into a list of overdue posts, missing files and tracking labels to review. Recalculate pooled campaign rates from supplied totals.\n\nCreator Post Ledger\nMatch a campaign plan to its evidence log by deliverable ID. Split late submissions, posted items awaiting proof, unverified claims and work still due.\n\nUTM Label Audit\nReview campaign link labels for blank or repeated UTM parameters, naming differences and duplicate combinations that may hide which placement drove a click. No URLs are opened.\n\nCreator Asset Check\nCheck a list of video deliverables against received file versions. Separate raw footage, final edits and captions. Hold newer unapproved versions instead of treating them as replacements.\n\nPooled Ad Rates\nCalculate combined CPM, click-through rate and cost per click using summed counts. Compare the pooled result with a simple average and flag missing metrics or undefined rates.\n\nUse redacted text. These workflows have no connected accounts or live actions. Review names, quantities, estimates and times before use.",
+    "category": "Business & Operations",
+    "defaultPrompt": [
+      "Which posts have a proof reference and which are still outstanding?",
+      "Check these campaign links for inconsistent UTM values.",
+      "Compute the combined CPM and click rate from my post totals."
+    ],
+    "logo": "./assets/icon.png",
+    "composerIcon": "./assets/icon.png",
+    "developerName": "GOUT99",
+    "websiteURL": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/creator-campaign-desk",
+    "privacyPolicyURL": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/privacy",
+    "termsOfServiceURL": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/terms",
+    "brandColor": "#304FE8"
+  }
+}

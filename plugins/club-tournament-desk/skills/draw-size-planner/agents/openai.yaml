@@ -1,0 +1,4 @@
+interface:
+  display_name: "Draw Size Planner"
+  short_description: "Count byes and knockout slots"
+  default_prompt: "Ten teams enter a single knockout with two courts, 15-minute games and three-minute changeovers. Rounds cannot overlap and there is no third-place match."

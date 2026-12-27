@@ -1,0 +1,4 @@
+interface:
+  display_name: "UTM Label Audit"
+  short_description: "Catch duplicate tracking tags"
+  default_prompt: "Placements P1 and P2 both use source newsletter, medium email, campaign spring and content hero. P3 repeats utm_source and puts utm_content after the fragment marker. Require a unique content value per placement."

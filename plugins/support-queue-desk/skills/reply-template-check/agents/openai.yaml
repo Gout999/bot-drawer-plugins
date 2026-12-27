@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reply Template Check"
+  short_description: "Find missing template fields"
+  default_prompt: "Allowed fields are first_name and order_id. Require first_name. T1 reads Hello {{first_name}}, update on {{order_id}}. T2 reads Hello {{First_Name}}, update on {{order_id}."

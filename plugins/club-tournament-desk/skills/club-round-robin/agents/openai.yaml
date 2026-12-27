@@ -1,0 +1,4 @@
+interface:
+  display_name: "Club Round Robin"
+  short_description: "Make singles or team fixtures"
+  default_prompt: "Five entrants A through E play each other once. Two courts are available. Games last 12 minutes with three minutes to change over between slots."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Creator Post Ledger"
+  short_description: "Check promised posts and proof"
+  default_prompt: "Cutoff 2027-05-10. P1 due May 8, P2 due May 9 and P3 due May 12. The log gives P1 posted May 9 with proof E1, and P2 posted May 8 without a reference. No entry for P3."

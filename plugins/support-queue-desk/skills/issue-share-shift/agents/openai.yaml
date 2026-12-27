@@ -1,0 +1,4 @@
+interface:
+  display_name: "Issue Share Shift"
+  short_description: "Separate volume from mix"
+  default_prompt: "Last period had 100 cases, including 30 delivery and 60 billing. This period has 200 cases, including 40 delivery and 150 billing. Each ticket has a single reason."

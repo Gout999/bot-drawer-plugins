@@ -1,0 +1,4 @@
+interface:
+  display_name: "Kit Part Yield"
+  short_description: "Count complete printed kits"
+  default_prompt: "Target 12 desk sets. Each needs one base and two clips. There are no prior parts. The batch made 13 bases with one reject and 25 clips with two rejects."

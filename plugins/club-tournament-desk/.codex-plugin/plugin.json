@@ -1,0 +1,30 @@
+{
+  "name": "club-tournament-desk",
+  "version": "1.0.0",
+  "description": "Make a round robin, check a court schedule for clashes, calculate a table from completed scores and size an elimination draw. Use team codes only.",
+  "author": {
+    "name": "GOUT99",
+    "url": "https://github.com/Gout999/bot-drawer"
+  },
+  "homepage": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/club-tournament-desk",
+  "repository": "https://github.com/Gout999/bot-drawer-plugins",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Club Tournament Desk",
+    "shortDescription": "Plan fixtures and audit scores",
+    "longDescription": "Make a round robin, check a court schedule for clashes, calculate a table from completed scores and size an elimination draw. Use team codes only.\n\nClub Round Robin\nGenerate a fixed-team round robin and split each round across available courts. Show byes for odd numbers, court slots and the last finish.\n\nCourt Clash Review\nCheck a proposed schedule for a court used twice, a team playing two games at once, short turnaround and repeated matchups. Supports different match lengths.\n\nLeague Table Audit\nBuild a league table from final scores using your win, draw and loss points. Keep unfinished games out of the table and show unresolved ties without inventing rules.\n\nDraw Size Planner\nSize a single-elimination draw, show the first-round byes and count court slots for every round. See how much time the tournament needs without predicting winners.\n\nUse redacted text. These workflows have no connected accounts or live actions. Review names, quantities, estimates and times before use.",
+    "category": "Productivity",
+    "defaultPrompt": [
+      "Create a round robin for seven teams and two courts.",
+      "Check my court slots and show short recovery gaps.",
+      "Show ties in a standings table without inventing a tie-break rule."
+    ],
+    "logo": "./assets/icon.png",
+    "composerIcon": "./assets/icon.png",
+    "developerName": "GOUT99",
+    "websiteURL": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/club-tournament-desk",
+    "privacyPolicyURL": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/privacy",
+    "termsOfServiceURL": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/terms",
+    "brandColor": "#304FE8"
+  }
+}

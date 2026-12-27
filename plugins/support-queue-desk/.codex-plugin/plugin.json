@@ -1,0 +1,30 @@
+{
+  "name": "support-queue-desk",
+  "version": "1.0.0",
+  "description": "Reconcile ticket counts, count staffed minutes to first reply, check template placeholders and compare issue rates across periods. Work from anonymized exports.",
+  "author": {
+    "name": "GOUT99",
+    "url": "https://github.com/Gout999/bot-drawer"
+  },
+  "homepage": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/support-queue-desk",
+  "repository": "https://github.com/Gout999/bot-drawer-plugins",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Support Queue Desk",
+    "shortDescription": "Check support logs and replies",
+    "longDescription": "Reconcile ticket counts, count staffed minutes to first reply, check template placeholders and compare issue rates across periods. Work from anonymized exports.\n\nTicket Flow Check\nReplay opened, resolved and reopened ticket IDs in order. Compare the expected open set with the final export, even if opposing errors cancel in the headline count.\n\nStaffed Reply Clock\nCount staffed minutes between opening and the first human reply. Use explicit shifts for lunch breaks, overnight coverage and holidays. Separate waiting requests from completed replies.\n\nReply Template Check\nCompare double-brace placeholders in reply drafts with an allowed field list. Flag misspellings, empty fields, broken braces and required values absent from a template.\n\nIssue Share Shift\nCompare two periods of support tickets by issue. See how an issue can grow in number while becoming a smaller fraction of all requests. Includes a remainder check.\n\nUse redacted text. These workflows have no connected accounts or live actions. Review names, quantities, estimates and times before use.",
+    "category": "Business & Operations",
+    "defaultPrompt": [
+      "Why do the closing ticket IDs differ from the expected backlog?",
+      "Measure the first reply in staffed minutes from my shifts.",
+      "Check our reply templates for fields the help desk does not recognize."
+    ],
+    "logo": "./assets/icon.png",
+    "composerIcon": "./assets/icon.png",
+    "developerName": "GOUT99",
+    "websiteURL": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/support-queue-desk",
+    "privacyPolicyURL": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/privacy",
+    "termsOfServiceURL": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/terms",
+    "brandColor": "#304FE8"
+  }
+}
