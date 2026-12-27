@@ -1,0 +1,11 @@
+{
+  "name": "photo-delivery-desk",
+  "version": "1.0.0",
+  "description": "Map client favorites to source files, align a second camera with one reference shot, compare required exports to delivered filenames and check the spread count of a photo book.",
+  "author": {
+    "name": "GOUT99",
+    "url": "https://github.com/Gout999/bot-drawer"
+  },
+  "homepage": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/photo-delivery-desk",
+  "repository": "https://github.com/Gout999/bot-drawer-plugins"
+}

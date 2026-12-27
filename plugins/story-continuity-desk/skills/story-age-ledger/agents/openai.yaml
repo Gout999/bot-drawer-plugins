@@ -1,0 +1,4 @@
+interface:
+  display_name: "Story Age Ledger"
+  short_description: "Check dates against ages"
+  default_prompt: "Miri was born 1995-05-04. Scene A is dated 2020-05-03 and calls her 25. Scene B is the next day and calls her 25 too."

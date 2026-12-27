@@ -1,0 +1,11 @@
+{
+  "name": "classroom-activity-desk",
+  "version": "1.0.0",
+  "description": "Help instructors check coverage of their original practice sets, catch duplicated choices, map a teacher-supplied key to a reordered version and schedule activity stations with transition time.",
+  "author": {
+    "name": "GOUT99",
+    "url": "https://github.com/Gout999/bot-drawer"
+  },
+  "homepage": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/classroom-activity-desk",
+  "repository": "https://github.com/Gout999/bot-drawer-plugins"
+}

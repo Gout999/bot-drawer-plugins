@@ -1,0 +1,4 @@
+interface:
+  display_name: "Camera Clock Match"
+  short_description: "Align two camera clocks"
+  default_prompt: "Camera B shows 2027-01-31 23:59:50 when reference A shows 2027-02-01 00:00:10. B photo L has capture time 2027-01-31 23:59:55 in the same time zone."

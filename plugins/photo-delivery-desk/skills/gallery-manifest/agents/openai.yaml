@@ -1,0 +1,4 @@
+interface:
+  display_name: "Gallery Manifest"
+  short_description: "Check a final photo export"
+  default_prompt: "Expected print/001.jpg, print/002.jpg and web/001.jpg. Actual print/001.jpg, print/002.JPG and web/002.jpg. Compare paths case-sensitively."

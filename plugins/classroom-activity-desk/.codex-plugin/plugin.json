@@ -1,0 +1,30 @@
+{
+  "name": "classroom-activity-desk",
+  "version": "1.0.0",
+  "description": "Help instructors check coverage of their original practice sets, catch duplicated choices, map a teacher-supplied key to a reordered version and schedule activity stations with transition time.",
+  "author": {
+    "name": "GOUT99",
+    "url": "https://github.com/Gout999/bot-drawer"
+  },
+  "homepage": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/classroom-activity-desk",
+  "repository": "https://github.com/Gout999/bot-drawer-plugins",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Classroom Activity Desk",
+    "shortDescription": "Check practice materials",
+    "longDescription": "Help instructors check coverage of their original practice sets, catch duplicated choices, map a teacher-supplied key to a reordered version and schedule activity stations with transition time.\n\nPractice Set Coverage\nCompare the points in an original practice set with an instructor’s target by learning objective. Find gaps, double counting and unassigned work before distributing the set.\n\nQuiz Option Review\nFind duplicated options, incomplete keys and repeated item IDs in a teacher’s own practice questions. Show which rows need an instructor to review the wording.\n\nVersion Key Map\nVerify reordered question versions and permuted answer choices against your own master key. Reject omissions and duplicated codes before creating a version-specific check sheet.\n\nStation Round Plan\nGive each small group a turn at every station with no double bookings. Reserve time for setup, transitions and closing, then return a printable rotation table.\n\nUse redacted text. These workflows have no connected accounts or live actions. Review names, quantities, estimates and times before use.",
+    "category": "Education & Research",
+    "defaultPrompt": [
+      "A practice set assigns 6 points to models and 4 to examples. My plan calls for 5 each. Compare them.",
+      "I wrote a practice question with a key of C and the options lake, river, river. What should I review?",
+      "Fit four groups into four stations over 45 minutes, with a five-minute introduction and two minutes between rotations."
+    ],
+    "logo": "./assets/icon.png",
+    "composerIcon": "./assets/icon.png",
+    "developerName": "GOUT99",
+    "websiteURL": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/classroom-activity-desk",
+    "privacyPolicyURL": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/privacy",
+    "termsOfServiceURL": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/terms",
+    "brandColor": "#304FE8"
+  }
+}

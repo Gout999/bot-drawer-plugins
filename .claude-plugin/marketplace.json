@@ -15,11 +15,25 @@
       "category": "Business & Operations"
     },
     {
+      "name": "classroom-activity-desk",
+      "source": "./plugins/classroom-activity-desk",
+      "version": "1.0.0",
+      "description": "Help instructors check coverage of their original practice sets, catch duplicated choices, map a teacher-supplied key to a reordered version and schedule activity stations with transition time.",
+      "category": "Education & Research"
+    },
+    {
       "name": "client-revision-desk",
       "source": "./plugins/client-revision-desk",
       "version": "1.0.0",
       "description": "Respond to extra requests, reconcile conflicting stakeholder notes, map time-coded edits across video revisions and turn a folder list into a clear client handoff.",
       "category": "Creativity"
+    },
+    {
+      "name": "craft-fair-desk",
+      "source": "./plugins/craft-fair-desk",
+      "version": "1.0.0",
+      "description": "Estimate the sales mix needed to cover a booth, fit production batches into available time, compare wholesale quotes to your unit costs and reconcile the end-of-day stock count.",
+      "category": "Business & Operations"
     },
     {
       "name": "exam-practice-desk",
@@ -57,6 +71,13 @@
       "category": "Business & Operations"
     },
     {
+      "name": "photo-delivery-desk",
+      "source": "./plugins/photo-delivery-desk",
+      "version": "1.0.0",
+      "description": "Map client favorites to source files, align a second camera with one reference shot, compare required exports to delivered filenames and check the spread count of a photo book.",
+      "category": "Creativity"
+    },
+    {
       "name": "rental-turnover-desk",
       "source": "./plugins/rental-turnover-desk",
       "version": "1.0.0",
@@ -68,6 +89,13 @@
       "source": "./plugins/speaker-cue-desk",
       "version": "1.0.0",
       "description": "Fit a presentation to a hard stop, chair a panel, turn timestamped transcripts into chapter notes and check how inserted or removed audio affects chapter markers.",
+      "category": "Creativity"
+    },
+    {
+      "name": "story-continuity-desk",
+      "source": "./plugins/story-continuity-desk",
+      "version": "1.0.0",
+      "description": "Check a draft against its own dates and character knowledge. Trace spelling variants to scenes and compare point-of-view coverage by scene count, word count and time away.",
       "category": "Creativity"
     },
     {

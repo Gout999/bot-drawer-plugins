@@ -1,0 +1,30 @@
+{
+  "name": "story-continuity-desk",
+  "version": "1.0.0",
+  "description": "Check a draft against its own dates and character knowledge. Trace spelling variants to scenes and compare point-of-view coverage by scene count, word count and time away.",
+  "author": {
+    "name": "GOUT99",
+    "url": "https://github.com/Gout999/bot-drawer"
+  },
+  "homepage": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/story-continuity-desk",
+  "repository": "https://github.com/Gout999/bot-drawer-plugins",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Story Continuity Desk",
+    "shortDescription": "Find fiction continuity slips",
+    "longDescription": "Check a draft against its own dates and character knowledge. Trace spelling variants to scenes and compare point-of-view coverage by scene count, word count and time away.\n\nStory Age Ledger\nCheck the ages in a story against birth dates and dated scenes. Preserve flashbacks and distinguish a possible error from an unresolved calendar convention.\n\nReveal Order Check\nTrace when a character learns a fact and when they use it. Spot apparent knowledge gaps without confusing what the reader knows with what the character knows.\n\nFiction Style Sheet\nCompare recorded character names, invented places and spellings against a house style sheet. Track approved aliases, missing entries and contradictory choices by scene.\n\nPOV Coverage\nCompare point-of-view balance by words and scenes, find back-to-back runs and measure the longest absence between appearances. No raw manuscript needed.\n\nUse redacted text. These workflows have no connected accounts or live actions. Review names, quantities, estimates and times before use.",
+    "category": "Creativity",
+    "defaultPrompt": [
+      "An invented character born on 4 May 1995 is called 25 on 3 May 2020. Is the number consistent?",
+      "Ivo acts on the gate code in scene 2. He first learns it in scene 5. How can I distinguish an error from a flashback?",
+      "Three of four scenes use one viewpoint. Does that mean the viewpoint has three quarters of the words?"
+    ],
+    "logo": "./assets/icon.png",
+    "composerIcon": "./assets/icon.png",
+    "developerName": "GOUT99",
+    "websiteURL": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/story-continuity-desk",
+    "privacyPolicyURL": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/privacy",
+    "termsOfServiceURL": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/terms",
+    "brandColor": "#304FE8"
+  }
+}

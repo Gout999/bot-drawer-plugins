@@ -1,6 +1,6 @@
 # Bot Drawer for Codex and Claude Code
 
-Install one of 11 focused plugins for shops, events, interviews and creative work. Each adds four English skills, with a short example and an expected result. Select only the packs you need.
+Install one of 15 focused plugins for shops, events, interviews and creative work. Each adds four English skills, with a short example and an expected result. Select only the packs you need.
 
 [Use on ChatGPT](https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs) · [Try the browser tools](https://gout99-bot-drawer.alexzhang060909.chatgpt.site/) · [Read individual skills](https://github.com/Gout999/bot-drawer/tree/main/skills)
 
@@ -26,14 +26,18 @@ Follow the pack name for an example with a checkable answer. To install a differ
 | Pack | Use it to | Selector |
 | --- | --- | --- |
 | [Catalog Import Desk](plugins/catalog-import-desk/) | Catch product import mistakes | `catalog-import-desk@bot-drawer` |
+| [Classroom Activity Desk](plugins/classroom-activity-desk/) | Check practice materials | `classroom-activity-desk@bot-drawer` |
 | [Client Revision Desk](plugins/client-revision-desk/) | Manage creative handoffs | `client-revision-desk@bot-drawer` |
+| [Craft Fair Desk](plugins/craft-fair-desk/) | Plan and count market stock | `craft-fair-desk@bot-drawer` |
 | [Exam Practice Desk](plugins/exam-practice-desk/) | Review mistakes and rehearse | `exam-practice-desk@bot-drawer` |
 | [Guest List Desk](plugins/guest-list-desk/) | Plan people, rooms and shifts | `guest-list-desk@bot-drawer` |
 | [Interview Practice Desk](plugins/interview-practice-desk/) | Prepare credible examples | `interview-practice-desk@bot-drawer` |
 | [Maker Order Desk](plugins/maker-order-desk/) | Check orders, stock and quotes | `maker-order-desk@bot-drawer` |
 | [Order Dispatch Desk](plugins/order-dispatch-desk/) | Check a shipment before pickup | `order-dispatch-desk@bot-drawer` |
+| [Photo Delivery Desk](plugins/photo-delivery-desk/) | Match selects to final files | `photo-delivery-desk@bot-drawer` |
 | [Rental Turnover Desk](plugins/rental-turnover-desk/) | Plan a short-stay changeover | `rental-turnover-desk@bot-drawer` |
 | [Speaker Cue Desk](plugins/speaker-cue-desk/) | Time talks and podcast edits | `speaker-cue-desk@bot-drawer` |
+| [Story Continuity Desk](plugins/story-continuity-desk/) | Find fiction continuity slips | `story-continuity-desk@bot-drawer` |
 | [Subtitle Review Desk](plugins/subtitle-review-desk/) | Check captions and timing | `subtitle-review-desk@bot-drawer` |
 | [Team Operations Desk](plugins/team-operations-desk/) | Trace actions and blockers | `team-operations-desk@bot-drawer` |
 

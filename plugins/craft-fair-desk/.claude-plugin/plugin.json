@@ -1,0 +1,11 @@
+{
+  "name": "craft-fair-desk",
+  "version": "1.0.0",
+  "description": "Estimate the sales mix needed to cover a booth, fit production batches into available time, compare wholesale quotes to your unit costs and reconcile the end-of-day stock count.",
+  "author": {
+    "name": "GOUT99",
+    "url": "https://github.com/Gout999/bot-drawer"
+  },
+  "homepage": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/craft-fair-desk",
+  "repository": "https://github.com/Gout999/bot-drawer-plugins"
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Version Key Map"
+  short_description: "Remap an author\u2019s answer key"
+  default_prompt: "Original Q1 has key B of ABC. Q2 has key C of ABC. Version 2 shows Q2 options CAB followed by Q1 options BAC. Each letter means the original label shown in that new position."

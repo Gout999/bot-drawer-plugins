@@ -1,0 +1,4 @@
+interface:
+  display_name: "Maker Batch Clock"
+  short_description: "Fit batches into work time"
+  default_prompt: "Three separate work windows of 50 minutes each. Target 19 greeting cards, no existing cards, six usable cards per batch and 45 minutes per uninterrupted batch."

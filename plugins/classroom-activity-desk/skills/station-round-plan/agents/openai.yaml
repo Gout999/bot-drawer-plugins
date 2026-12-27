@@ -1,0 +1,4 @@
+interface:
+  display_name: "Station Round Plan"
+  short_description: "Schedule activity rotations"
+  default_prompt: "Four groups, four stations, 45 minutes. Allow 5 minutes at the start, zero closing minutes and 2 minutes between rotations. Each activity needs at least 8 minutes."

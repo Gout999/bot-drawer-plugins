@@ -1,0 +1,4 @@
+interface:
+  display_name: "Stall Stock Close"
+  short_description: "Reconcile fair-day counts"
+  default_prompt: "Red opened with 40. Sales 17, gifts 2, closing count 19. Blue opened with 20, sales 4, closing count 18. No other movements."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Market Table Target"
+  short_description: "Test a booth fee against stock"
+  default_prompt: "The table costs $90. One candle sells for $10 and costs $4, with nine in stock. One card sells for $5 and costs $2, with 30 in stock. Each basket is one of each."

@@ -1,0 +1,30 @@
+{
+  "name": "craft-fair-desk",
+  "version": "1.0.0",
+  "description": "Estimate the sales mix needed to cover a booth, fit production batches into available time, compare wholesale quotes to your unit costs and reconcile the end-of-day stock count.",
+  "author": {
+    "name": "GOUT99",
+    "url": "https://github.com/Gout999/bot-drawer"
+  },
+  "homepage": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/craft-fair-desk",
+  "repository": "https://github.com/Gout999/bot-drawer-plugins",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Craft Fair Desk",
+    "shortDescription": "Plan and count market stock",
+    "longDescription": "Estimate the sales mix needed to cover a booth, fit production batches into available time, compare wholesale quotes to your unit costs and reconcile the end-of-day stock count.\n\nMarket Table Target\nSee how many repetitions of your expected product mix would cover a table fee and other event costs. Identify the first item that runs out before the target.\n\nMaker Batch Clock\nTurn a fair stock target into whole batches and schedule them into real work windows. Show partial evenings that cannot hold the next uninterrupted batch.\n\nWholesale Unit Check\nSeparate materials, labor, packaging and order-level costs when reviewing a shop’s wholesale offer. See exactly when a larger order can cover a fixed setup cost.\n\nStall Stock Close\nCompare the units left after a market with sales, returns, gifts, damaged items and fresh deliveries. Keep overages and shortages visible even if they cancel in the total.\n\nUse redacted text. These workflows have no connected accounts or live actions. Review names, quantities, estimates and times before use.",
+    "category": "Business & Operations",
+    "defaultPrompt": [
+      "A market table costs $90. One candle contributes $6 and one card $3 after variable costs. How many pairs cover the table?",
+      "I can make six per batch in 45 minutes. I have 150 minutes and need 19 pieces. Check the plan.",
+      "Starting stock was 40, I sold 17 and gifted two. I counted 19 remaining. What needs checking?"
+    ],
+    "logo": "./assets/icon.png",
+    "composerIcon": "./assets/icon.png",
+    "developerName": "GOUT99",
+    "websiteURL": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/craft-fair-desk",
+    "privacyPolicyURL": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/privacy",
+    "termsOfServiceURL": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/terms",
+    "brandColor": "#304FE8"
+  }
+}

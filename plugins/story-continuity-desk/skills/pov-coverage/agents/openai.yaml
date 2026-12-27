@@ -1,0 +1,4 @@
+interface:
+  display_name: "POV Coverage"
+  short_description: "Compare scene and word shares"
+  default_prompt: "Four scenes in reading order. S1 Jo 100 words, S2 Jo 100, S3 Lin 700, S4 Jo 100."

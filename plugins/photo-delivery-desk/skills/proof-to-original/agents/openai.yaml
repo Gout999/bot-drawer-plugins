@@ -1,0 +1,4 @@
+interface:
+  display_name: "Proof to Original"
+  short_description: "Match clients\u2019 favorite files"
+  default_prompt: "Picks are J-04.jpg, J-07.jpg and J-04.jpg again. J-04.jpg maps to A/0007.CR3. J-07.jpg maps to both A/0010.CR3 and B/0010.CR3."

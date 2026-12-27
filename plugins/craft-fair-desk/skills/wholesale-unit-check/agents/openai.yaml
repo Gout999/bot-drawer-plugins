@@ -1,0 +1,4 @@
+interface:
+  display_name: "Wholesale Unit Check"
+  short_description: "Check a shop\u2019s proposed price"
+  default_prompt: "A shop offers $8 each for 20 pieces. Materials $3 and packaging $1 per piece. Ten minutes of labor per item at $18 per hour. One setup cost of $30."

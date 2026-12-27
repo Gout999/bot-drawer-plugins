@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reveal Order Check"
+  short_description: "Track who knows a secret"
+  default_prompt: "Scene 1 reveals the passphrase to the reader. Ivo uses it in scene 2. Mira learns it in scene 3. Ivo learns it in scene 5. Story order matches scene number."

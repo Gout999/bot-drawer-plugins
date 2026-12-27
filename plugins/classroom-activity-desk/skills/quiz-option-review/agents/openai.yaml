@@ -1,0 +1,4 @@
+interface:
+  display_name: "Quiz Option Review"
+  short_description: "Flag ambiguous quiz choices"
+  default_prompt: "My single-answer practice item Q7 has key C and choices A lake, B river, C river. Q8 has key D and only three distinct choices."

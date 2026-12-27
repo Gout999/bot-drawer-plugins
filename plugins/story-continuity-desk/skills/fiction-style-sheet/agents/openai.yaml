@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fiction Style Sheet"
+  short_description: "Find inconsistent names"
+  default_prompt: "Place P has preferred form Lark Quay with alias The Quay. In scene A it reads Lark Quay. B uses The Quay. C uses Lark Key."

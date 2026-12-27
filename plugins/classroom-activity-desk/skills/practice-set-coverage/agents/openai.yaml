@@ -1,0 +1,4 @@
+interface:
+  display_name: "Practice Set Coverage"
+  short_description: "Check points by objective"
+  default_prompt: "Targets are 5 points for models and 5 for examples. Q1 models 4, Q2 models 2, Q3 examples 4."

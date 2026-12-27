@@ -1,0 +1,11 @@
+{
+  "name": "story-continuity-desk",
+  "version": "1.0.0",
+  "description": "Check a draft against its own dates and character knowledge. Trace spelling variants to scenes and compare point-of-view coverage by scene count, word count and time away.",
+  "author": {
+    "name": "GOUT99",
+    "url": "https://github.com/Gout999/bot-drawer"
+  },
+  "homepage": "https://gout99-bot-drawer.alexzhang060909.chatgpt.site/packs/story-continuity-desk",
+  "repository": "https://github.com/Gout999/bot-drawer-plugins"
+}

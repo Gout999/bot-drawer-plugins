@@ -1,0 +1,4 @@
+interface:
+  display_name: "Album Spread Budget"
+  short_description: "Fit picks into a photo book"
+  default_prompt: "Fourteen usable spreads include two single-image heroes. Other spreads hold up to three images each. There are 42 chosen images including the two heroes. Extra spreads can be added individually."
